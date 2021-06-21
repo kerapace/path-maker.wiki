@@ -12,5 +12,5 @@ What I'm aiming for at first is to make a basic graph paper app, with the abilit
 
 ## Frameworks and Architecture
 
-I'm going to be rendering most of the graphics in my application using SVG elements, so I'm going to be using GSAP to let me animate elements that are in the process of being constructed, while using JavaScript to save and persist in localStorage the elements that have been rendered. Depending on how much time I have, I may or may not look into additional views with something like WebGL as well.
+I'm going to be rendering most of the graphics in my application using SVG elements, so I'm going to be using GSAP to let me animate elements that are in the process of being constructed, while using JavaScript/HTML5 to instantiate and use a canvas element, as well as to save and persist in localStorage the elements that have been rendered. Depending on how much time I have, I may or may not look into additional views with something like WebGL as well.
 
